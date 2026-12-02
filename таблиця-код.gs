@@ -417,7 +417,7 @@ function записатиЖурнал(р) {
 function зараз() {
   return Utilities.formatDate(
     new Date(),
-    SpreadsheetApp.getActive().getSpreadsheetTimeZone() || 'Europe/Kyiv',
+    'Europe/Kyiv',   // завжди київський час, незалежно від налаштувань таблиці
     'dd.MM.yyyy HH:mm'
   );
 }
